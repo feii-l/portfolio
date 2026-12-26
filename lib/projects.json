@@ -1,5 +1,12 @@
 [
   {
+    "title": "How Well Done Will Your City Be?",
+    "year": "2026",
+    "url": "https://gymgymgym-alina.github.io/local-warming/",
+    "image": "images/local-warming.png",
+    "description": "Made with Abigail Suwargo and Alina Gao. An interactive, kitchen-themed story about how much 30 cities could warm by 2100. Readers pick a city, guess its warming, then compare low and high emissions across four CMIP6 climate models. D3, JavaScript, HTML, CSS."
+  },
+  {
     "title": "Bikewatching",
     "image": "images/bikewatching.png",
     "description": "An interactive Mapbox + D3 map of about 260,000 Bluebikes rides in Boston and Cambridge from March 2024. Circle size shows each station's traffic, color shows whether more bikes leave or arrive, and a time slider filters by time of day.",
@@ -10,7 +17,7 @@
     "title": "Persuasive or Deceptive Visualization?",
     "year": "2026",
     "image": "https://feii-l.github.io/Persuasive-or-Deceptive-Visualization-/project2/pro_map.png",
-    "description": "DSC 106 team project. Using Guttmacher Institute data, we built one visualization arguing that abortion access in the U.S. is severely restricted and one arguing that it is not, from the same cleaned dataset, then reflected on where persuasion becomes deception. Python, Pandas, Plotly.",
+    "description": "Team project. Using Guttmacher Institute data, we built one visualization arguing that abortion access in the U.S. is severely restricted and one arguing that it is not, from the same cleaned dataset, then reflected on where persuasion becomes deception. Python, Pandas, Plotly.",
     "url": "https://feii-l.github.io/Persuasive-or-Deceptive-Visualization-/"
   },
   {

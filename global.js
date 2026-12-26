@@ -20,9 +20,8 @@ let pages = [
   { url: 'https://github.com/feii-l', title: 'GitHub' },
 ];
 
-const BASE_PATH = (location.hostname === 'localhost' || location.hostname === '127.0.0.1')
-  ? '/portfolio/'        
-  : '/portfolio/';       
+// the folder this file is in, so links work on GitHub Pages and on any local server
+const BASE_PATH = new URL('.', import.meta.url).pathname;
 
 let nav = document.createElement('nav');
 document.body.prepend(nav);
